@@ -56,3 +56,7 @@ Git功能太多，我也不是很理解，不过我会尽量写简单点，让�
 ## 关于
 ### 此ReadMe从"闪电工作室"(团队队长的工作室)搬运!
 点击前往：[Git基操](https://github.com/LightningLion-Studio/.github-private)
+
+## Campura One / 域校屿
+
+- [贡献归属与版本范围声明 / Contribution and Version Scope](https://github.com/TheResistorStudioWH/.github/blob/main/CAMPURA_ONE_CONTRIBUTIONS.md)
